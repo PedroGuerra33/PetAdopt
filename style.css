@@ -24,24 +24,53 @@ header {
   cursor: pointer;
 }
 
-.banner article {
+.banner {
+  height: 80vh;
+  background-color: red;
+}
+
+article {
   display: flex;
   justify-content: space-evenly;
-  height: 30vh;
+  align-items: center;
+  height: 50vh;
 }
-.banner article .infopet {
-  width: 30%;
+article .infoPet {
+  width: 35%;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
 }
-.banner article .infopet h1 {
-  color: #F97415;
-  font-size: 2.5rem;
+article .infoPet #nomeDoPet {
+  color: #f97415;
+  font-size: 3.75rem;
 }
-.banner article .infopet p {
+article .infoPet #descricao {
   font-size: 1.5rem;
 }
-.banner article .infopet #fotoGrande {
-  width: 70%;
+article #fotoGrande {
+  width: 40%;
+}
+
+.galeria {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.pet {
+  width: 20%;
+  height: 25vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.pet .descricao, .pet .nome {
+  display: none;
+}
+
+.imgPet {
+  width: 50%;
+  height: 20vh;
+  border-radius: 100%;
 }/*# sourceMappingURL=style.css.map */
